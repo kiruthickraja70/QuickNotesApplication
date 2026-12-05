@@ -1,0 +1,177 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 48px 18px;
+    background: #f4f6fb;
+    color: #20243a;
+    font-family: Inter, Arial, sans-serif;
+}
+
+.container {
+    width: min(100%, 720px);
+    margin: 0 auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.logo {
+    display: inline-grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 15px;
+    background: #e7e9ff;
+    color: #5558d9;
+    font-size: 28px;
+}
+
+h1 {
+    margin: 12px 0 6px;
+    font-size: 32px;
+}
+
+header p {
+    margin: 0;
+    color: #777b90;
+}
+
+.composer, .notes-section {
+    background: #fff;
+    border: 1px solid #e9eaf1;
+    border-radius: 18px;
+    padding: 22px;
+    box-shadow: 0 10px 30px rgba(35, 39, 70, 0.05);
+}
+
+.composer label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+textarea {
+    display: block;
+    width: 100%;
+    min-height: 135px;
+    resize: vertical;
+    border: 1px solid #e0e2ec;
+    border-radius: 12px;
+    padding: 14px;
+    outline: none;
+    font: inherit;
+    line-height: 1.5;
+}
+
+textarea:focus {
+    border-color: #7779e8;
+    box-shadow: 0 0 0 3px rgba(119, 121, 232, 0.12);
+}
+
+.composer-footer, .section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.composer-footer {
+    margin-top: 13px;
+}
+
+#charCount, #noteCount {
+    color: #85899b;
+    font-size: 13px;
+}
+
+button {
+    border: 0;
+    border-radius: 10px;
+    padding: 11px 16px;
+    background: #5c5fdf;
+    color: white;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #484bc5;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+#status {
+    min-height: 18px;
+    margin: 10px 0 0;
+    color: #278354;
+    font-size: 13px;
+}
+
+.notes-section {
+    margin-top: 22px;
+}
+
+.section-heading h2 {
+    margin: 0 0 16px;
+    font-size: 19px;
+}
+
+.notes-list {
+    display: grid;
+    gap: 12px;
+}
+
+.note-card {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 14px;
+    padding: 15px;
+    border: 1px solid #ececf3;
+    border-radius: 12px;
+    background: #fbfbfe;
+}
+
+.note-content {
+    margin: 0;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    line-height: 1.5;
+}
+
+.delete-btn {
+    flex-shrink: 0;
+    padding: 8px 11px;
+    background: #fff0f0;
+    color: #c23c49;
+    font-size: 13px;
+}
+
+.delete-btn:hover {
+    background: #ffe0e2;
+}
+
+.empty-state {
+    margin: 0;
+    padding: 22px 10px;
+    text-align: center;
+    color: #9295a5;
+    border: 1px dashed #dfe1eb;
+    border-radius: 12px;
+}
+
+@media (max-width: 520px) {
+    body { padding: 28px 12px; }
+    .composer, .notes-section { padding: 17px; }
+    h1 { font-size: 27px; }
+}
